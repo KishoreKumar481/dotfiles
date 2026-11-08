@@ -2,7 +2,7 @@
 # Apply my custom Brave keyboard shortcuts (brave.accelerators) from accelerators.json.
 # Brave Sync does not carry these, so run this once after Brave's first launch.
 #
-# Usage: close Brave completely, then run:  ./apply-shortcuts.sh
+# Usage: close Brave completely, then run:  ./brave-shortcuts-apply.sh
 set -euo pipefail
 
 here="$(cd "$(dirname "$0")" && pwd)"
