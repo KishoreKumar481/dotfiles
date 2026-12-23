@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Pure Black",
+  "version": "1.0",
+  "description": "Pure black Helium theme matching the nvim tokyonight setup (#000000 / #CBE0F0).",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "frame_incognito": [0, 0, 0],
+      "frame_incognito_inactive": [0, 0, 0],
+      "toolbar": [0, 0, 0],
+      "background_tab": [0, 0, 0],
+      "background_tab_inactive": [0, 0, 0],
+      "background_tab_incognito": [0, 0, 0],
+      "background_tab_incognito_inactive": [0, 0, 0],
+      "ntp_background": [0, 0, 0],
+      "omnibox_background": [26, 26, 26],
+      "tab_text": [101, 209, 255],
+      "tab_background_text": [203, 224, 240],
+      "tab_background_text_inactive": [203, 224, 240],
+      "bookmark_text": [203, 224, 240],
+      "ntp_text": [203, 224, 240],
+      "omnibox_text": [203, 224, 240],
+      "toolbar_button_icon": [203, 224, 240],
+      "toolbar_text": [203, 224, 240],
+      "ntp_link": [84, 121, 152]
+    },
+    "properties": {
+      "ntp_background_alignment": "center"
+    }
+  }
+}
